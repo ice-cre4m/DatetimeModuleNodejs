@@ -1,0 +1,16 @@
+{
+  "name": "datetimemodulenodejs",
+  "version": "1.0.0",
+  "description": "Check if a date is valid and get the day of the week for a given date.",
+  "license": "MIT",
+  "author": "santiago.ochoa",
+  "type": "commonjs",
+  "main": "src/index.js",
+  "keywords": [
+    "date",
+    "nodejs"
+  ],
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
